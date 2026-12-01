@@ -455,3 +455,9 @@ https://reallyfreegeoip.org:443/xml/
 https://reallyfreegeoip.org:443/xml/x.x.x.x
 https://siedle-balkan.com/Kortspillets.prx
 https://thelittlecupandsaucer.com.au/ScreenConnect.ClientSetup.exe
+http://172.245.92.240/Albatrosserne.lzh
+http://172.245.92.240/bybEsg210.bin
+http://172.245.92.240/Cardioaccelerator.dsp
+http://172.245.92.240/Sadducize.pcx
+http://ip-api.com/json/
+http://pro.ip-api.com/line/?key=QPVvv1rHQJD2pd2&fields=25948155
